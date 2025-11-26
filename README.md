@@ -1,0 +1,2 @@
+# VoidBox
+una scalola vuota
